@@ -92,10 +92,7 @@ namespace QM_ExtraDeployChecks
 
             message.AppendLine("Continue anyway?");
 
-            UI.Chain<ConfirmDialogWindow>().Invoke(delegate (ConfirmDialogWindow v)
-            {
-                v.Configure(__instance.ConfirmStartMissionDialog, message.ToString());
-            }).Show();
+            ScrollableConfirmDialogWindow.Show(message.ToString(), __instance.ConfirmStartMissionDialog);
 
             return false;
         }
