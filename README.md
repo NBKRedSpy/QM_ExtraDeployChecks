@@ -6,7 +6,7 @@ Just deployed on a mission to find that the merc wasn't reloaded from the previo
 
 This mod includes optional loadout checks to the deployment window.
 
-When deploying, the confirmation window will be shown if any of the optional checks below fail.
+When deploying, the confirmation window will be shown if any of the optional checks below fail. Long warnings can be scrolled with the mouse wheel, scrollbar, or the game's controller scroll input.
 
 # Configuration
 
@@ -24,11 +24,6 @@ The configuration file will be created on the first game run and can be found at
 |Weapon Slot Empty|Checks if any weapon slot is not filled.  Head, body, legs, feet|CheckWeaponSlotNotFilled|true|
 |Food in Inventory|Checks if there is food in the inventory|CheckFoodInInventory|true|
 
-# Rough Edges
-## UI Overdraw
-The game's confirmation dialog does expand to the text size.
-The warnings are still readable, just not pretty.
-
 # Support
 If you enjoy my mods and want to buy me a coffee, check out my [Ko-Fi](https://ko-fi.com/nbkredspy71915) page.
 Thanks!
@@ -36,38 +31,8 @@ Thanks!
 # Source Code
 Source code is available on GitHub at https://github.com/NBKRedSpy/QM_ExtraDeployChecks
 
+# Change Log
+https://github.com/NBKRedSpy/QM_ExtraDeployChecks/blob/main/CHANGELOG.md
+
 # Credits
 * Special thanks to Crynano for his excellent Mod Configuration Menu. 
-
-
-# Change Log
-
-## 1.6.0
-* Adds check for food.  
-    * Thank you to Devined for adding this feature
-    
-## 1.5.5
-* Beta to 1.0 promotion
-
-## 1.5.4
-* Fix: Vest slots were not checked.
-* Fix: Weapon based arm augments would give an empty weapon slot warning.  
-    * Thanks to Steam user KitKat for reporting this!
-* Updated version detection for new "UNSTABLE BETA" format.
-* Updated to support latest update.
-
-## 1.5.3 
-* 0.9.8.2 compatibility. 
-
-## 1.5.2
-* Fix for incorrect empty weapon slot check.
-
-## 1.5.1
-* Added check for empty weapon slot.
-
-## 1.5.0 
-* Added MCM.
-
-## 1.4.0
-* The names of items are now localized.  See note about missing ammo above.
-
