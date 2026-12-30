@@ -54,6 +54,7 @@
 		</ItemGroup>
 		<Message Importance="high" Text="Workshop folder: $(WorkshopPath)" />
 		<MakeDir Directories="$(WorkshopPath)" ContinueOnError="true" />
+		<Copy SourceFiles="../../main-repo/media/thumbnail.png" DestinationFolder="$(WorkshopPath)" />
 		<Copy SourceFiles="@(BuildSource)" DestinationFolder="$(WorkshopPath)" />
 	</Target>
 
