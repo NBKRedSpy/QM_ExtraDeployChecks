@@ -5,7 +5,7 @@ Just deployed on a mission to find that the merc wasn't reloaded from the previo
 
 This mod includes optional loadout checks to the deployment window.
 
-When deploying, the confirmation window will be shown if any of the optional checks below fail.
+When deploying, the confirmation window will be shown if any of the optional checks below fail. Long warnings can be scrolled with the mouse wheel, scrollbar, or the game's controller scroll input.
 
 [h1]Configuration[/h1]
 
@@ -95,13 +95,6 @@ The configuration file will be created on the first game run and can be found at
 [/tr]
 [/table]
 
-[h1]Rough Edges[/h1]
-
-[h2]UI Overdraw[/h2]
-
-The game's confirmation dialog does expand to the text size.
-The warnings are still readable, just not pretty.
-
 [h1]Support[/h1]
 
 If you enjoy my mods and want to buy me a coffee, check out my [url=https://ko-fi.com/nbkredspy71915]Ko-Fi[/url] page.
@@ -111,58 +104,11 @@ Thanks!
 
 Source code is available on GitHub at https://github.com/NBKRedSpy/QM_ExtraDeployChecks
 
+[h1]Change Log[/h1]
+
+https://github.com/NBKRedSpy/QM_ExtraDeployChecks/blob/main/CHANGELOG.md
+
 [h1]Credits[/h1]
 [list]
 [*]Special thanks to Crynano for his excellent Mod Configuration Menu.
-[/list]
-
-[h1]Change Log[/h1]
-
-[h2]1.6.0[/h2]
-[list]
-[*]Adds check for food.
-[list]
-[*]Thank you to Devined for adding this feature
-[/list]
-[/list]
-
-[h2]1.5.5[/h2]
-[list]
-[*]Beta to 1.0 promotion
-[/list]
-
-[h2]1.5.4[/h2]
-[list]
-[*]Fix: Vest slots were not checked.
-[*]Fix: Weapon based arm augments would give an empty weapon slot warning.
-[list]
-[*]Thanks to Steam user KitKat for reporting this!
-[/list]
-[*]Updated version detection for new "UNSTABLE BETA" format.
-[*]Updated to support latest update.
-[/list]
-
-[h2]1.5.3[/h2]
-[list]
-[*]0.9.8.2 compatibility.
-[/list]
-
-[h2]1.5.2[/h2]
-[list]
-[*]Fix for incorrect empty weapon slot check.
-[/list]
-
-[h2]1.5.1[/h2]
-[list]
-[*]Added check for empty weapon slot.
-[/list]
-
-[h2]1.5.0[/h2]
-[list]
-[*]Added MCM.
-[/list]
-
-[h2]1.4.0[/h2]
-[list]
-[*]The names of items are now localized.  See note about missing ammo above.
 [/list]

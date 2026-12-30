@@ -13,6 +13,11 @@ namespace QM_ExtraDeployChecks
         private CommonButton _noButton;
         private TextMeshProUGUI _caption;
         private ScrollRect _scrollRect;
+        private RectTransform _backgroundRect;
+        private RectTransform _windowRect;
+        private float _baseCaptionHeight;
+        private float _baseBackgroundHeight;
+        private float _baseWindowHeight;
         private Vector2 _viewportSize;
         private Action<ConfirmDialogWindow.Option> _onOptionSelected;
 
@@ -62,6 +67,11 @@ namespace QM_ExtraDeployChecks
         {
             var textRect = _caption.rectTransform;
             var parent = textRect.parent;
+            _backgroundRect = (RectTransform)parent;
+            _windowRect = (RectTransform)parent.parent;
+            _baseCaptionHeight = textRect.rect.height;
+            _baseBackgroundHeight = _backgroundRect.rect.height;
+            _baseWindowHeight = _windowRect.rect.height;
             int siblingIndex = textRect.GetSiblingIndex();
             var root = new GameObject("ScrollableCaption", typeof(RectTransform), typeof(ScrollRect));
             root.layer = textRect.gameObject.layer;
@@ -137,6 +147,11 @@ namespace QM_ExtraDeployChecks
         {
             _caption.text = message.ColorFirstLetter(Colors.Yellow);
             Localization.ActualizeFontAndSize(_caption, TextContext.LongText);
+            const string sampleLines = "Ag\nAg\nAg\nAg\nAg\nAg\nAg\nAg\nAg\nAg";
+            float minimumHeight = _caption.GetPreferredValues(sampleLines).y;
+            float extraHeight = Mathf.Max(0f, minimumHeight - _baseCaptionHeight);
+            _windowRect.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, _baseWindowHeight + extraHeight);
+            _backgroundRect.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, _baseBackgroundHeight + extraHeight);
             _yesButton.ChangeLabel("ui.dialog.yes");
             _noButton.ChangeLabel("ui.dialog.no_option");
             _onOptionSelected = onOptionSelected;
